@@ -9,4 +9,4 @@ Some configurations that are made available to you includes:
 
 See also:
 
-* [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
+* [How do I get started?](https://github.com/Microsoft/AppSource/wiki/How-do-I-get-started%3F)
