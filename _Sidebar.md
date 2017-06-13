@@ -1,6 +1,6 @@
 ## [AppSource Test Drives](https://github.com/Microsoft/AppSource/wiki)
 * [How does it work?](https://github.com/Microsoft/AppSource/wiki/How-does-it-work%3F)
-* [What does the test drive framework give me?](https://github.com/Azure/AzureTestDrive/wiki/What-does-the-test-drive-framework-give-me%3F)
+* [What does the test drive framework give me?](https://github.com/Microsoft/AppSource/wiki/What-does-the-test-drive-framework-give-me%3F)
 * [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
     1. [Custom configurations using Azure functions](https://github.com/Azure/AzureTestDrive/wiki/Custom-configurations-using-Azure-functions)
     2. [Setup your Azure subscription for Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Setup-your-Azure-subscription-for-Test-Drives)
