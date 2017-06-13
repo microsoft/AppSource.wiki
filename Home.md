@@ -19,4 +19,4 @@ See also:
 
 * [How does it work?](https://github.com/Microsoft/AppSource/wiki/How-does-it-work%3F)
 * [What does the test drive framework give me?](https://github.com/Microsoft/AppSource/wiki/What-does-the-test-drive-framework-give-me%3F)
-* [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
+* [How do I get started?](https://github.com/Microsoft/AppSource/wiki/How-do-I-get-started%3F)
